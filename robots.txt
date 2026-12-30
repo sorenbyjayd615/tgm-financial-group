@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tgm-financial-group.vercel.app/sitemap.xml
+Sitemap: https://tgmfinancialgroup.vercel.app/sitemap.xml
